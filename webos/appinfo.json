@@ -1,0 +1,18 @@
+{
+  "id": "com.alphatester.music-generator",
+  "version": "1.0.0",
+  "vendor": "alphatester",
+  "type": "web",
+  "main": "index.html",
+  "title": "Music Generator",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#0C0E12",
+  "resolution": "1920x1080",
+  "uiRevision": 2,
+  "handlesRelaunch": true,
+  "supportGIP": true,
+  "disableBackHistoryAPI": false,
+  "requiredACG": [],
+  "appDescription": "Songs mit KI erzeugen, verwalten und abspielen."
+}
