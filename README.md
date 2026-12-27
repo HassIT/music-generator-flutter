@@ -54,6 +54,7 @@ otherwise crash the webOS WebAppMgr renderer. Package metadata lives in
 flutter analyze
 flutter test
 ```
+<img width="720" height="540" alt="grafik" src="https://github.com/user-attachments/assets/d893d6dd-36c8-4a8e-bd34-68d2b2fb8303" />
 
 Architecture notes and the backend contract are documented in
 [`flutter_spec_f_r_cody_memory_heap.md`](flutter_spec_f_r_cody_memory_heap.md).
