@@ -1,3 +1,7 @@
+Tech Advisar
+<img width="1024" height="1024" alt="TechAdvisar" src="https://github.com/user-attachments/assets/11eb8970-4804-4174-8e24-2447b67e9673" />
+
+
 # Music Generator (Flutter)
 
 Flutter port of the Music Generator remote app (iOS-first, Android-compatible).
