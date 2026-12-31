@@ -62,3 +62,13 @@ flutter test
 
 Architecture notes and the backend contract are documented in
 [`flutter_spec_f_r_cody_memory_heap.md`](flutter_spec_f_r_cody_memory_heap.md).
+
+
+
+
+https://github.com/user-attachments/assets/d37ff24b-5d26-457c-9a4d-b8f6439e85f6
+
+
+
+
+
